@@ -1,0 +1,7 @@
+services:
+  debian-ttyd:
+    image: ghcr.io/glendon2002/debian-ttyd:latest
+    container_name: debian-ttyd
+    ports:
+      - "3080:7681" # puertos
+    restart: unless-stopped
